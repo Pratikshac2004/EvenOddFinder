@@ -1,7 +1,7 @@
 # Even Odd Finder 🔢
 
 A simple **JSP-based web application** that allows users to enter an integer
-and checks whether the number is **Even or Odd**.
+and checks whether the number is **Even or Odd** using JavaScript for input validation and JSP with Java for server-side processing.
 
 ---
 
@@ -59,7 +59,8 @@ EvenOddFinder/
 3️⃣ Start the Tomcat server  
 4️⃣ Open your browser and visit:  
 
-http://localhost:8080/Even-Odd-Finder-JSP/index.jsp
+http://localhost:8080/EvenOddFinder/index.jsp
+
 
 
 
